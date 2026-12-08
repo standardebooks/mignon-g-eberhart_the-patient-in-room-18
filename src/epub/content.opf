@@ -32,18 +32,18 @@
 		<meta property="file-as" refines="#title">Patient in Room 18, The</meta>
 		<meta property="dcterms:alternative" refines="#title">The Patient in Room Eighteen</meta>
 		<dc:subject id="subject-1">Detective and mystery stories</dc:subject>
-		<dc:subject id="subject-2">Medical fiction</dc:subject>
-		<dc:subject id="subject-3">Nurses--Fiction</dc:subject>
-		<dc:subject id="subject-4">Women detectives--United States--Fiction</dc:subject>
-		<dc:subject id="subject-5">Keate, Sarah (Fictitious character)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85037260</meta>
+		<dc:subject id="subject-2">Medical fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh99014359</meta>
+		<dc:subject id="subject-3">Nurses--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008108420</meta>
+		<dc:subject id="subject-4">Women detectives--United States--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2010118865</meta>
+		<dc:subject id="subject-5">Keate, Sarah (Fictitious character)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">Unknown</meta>
 		<meta property="schema:genre">Mystery</meta>
